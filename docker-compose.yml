@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  nginx:
+    build: .
+    container_name: nginx-ms
+
+    logging:
+      driver: "local"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+    ports:
+      - "80:80"
+      # - "443:443"
+    networks:
+      - app-network
+
+networks:
+  app-network:
+    driver: bridge
