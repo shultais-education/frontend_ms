@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<!-- saved from url=(0022)http://ms.local/ -->
-<html lang="ru"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    
+<html lang="ru">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
     <link rel="stylesheet" type="text/css" href="/css/bootstrap.min.css">
     <link rel="stylesheet" type="text/css" href="/css/styles.css">
-    
+
 
     <meta name="keywords" content="">
     <meta name="description" content="">
@@ -17,7 +18,7 @@
     <title>FastAPI</title>
 </head>
 <body>
-    
+
 <div class="container">
     <header class="border-bottom lh-1 py-3">
         <div class="row flex-nowrap justify-content-between align-items-center">
@@ -28,94 +29,60 @@
                 </a>
             </div>
             <div class="col-4 d-flex justify-content-end align-items-center">
-                
-            <a class="btn btn-sm btn-outline-secondary mx-1" href="http://ms.local/cabinet/login/">Войти</a>
-
-
+                <a class="btn btn-sm btn-outline-secondary mx-1" href="http://ms.local/cabinet/login/">Войти</a>
             </div>
         </div>
     </header>
 
-    
-
-<div class="nav-scroller py-1 mb-3 border-bottom">
-    <nav class="nav nav-underline justify-content-between">
-        
-            
-    <a class="nav-item nav-link link-body-emphasis active" href="http://ms.local/">Главная</a>
-
-        
-            
-    <a class="nav-item nav-link link-body-emphasis" href="http://ms.local/houses">Дома</a>
-
-        
-            
-    <a class="nav-item nav-link link-body-emphasis" href="http://ms.local/flats">Квартиры</a>
-
-        
-            
-    <a class="nav-item nav-link link-body-emphasis" href="http://ms.local/pool">С бассейном</a>
-
-        
-            
-    <a class="nav-item nav-link link-body-emphasis" href="http://ms.local/a-frames">А-фреймы</a>
-
-        
-            
-    <a class="nav-item nav-link link-body-emphasis" href="http://ms.local/cabinet/orders">Бронирования</a>
-
-        
-    </nav>
-</div>
-
-
-</div>
-
-    <main>
-        <div class="container text-left py-0">
-        
-    <form method="get" class="row align-items-end my-5 py-0 px-0 mx-0">
-        <input type="hidden" name="landlord" id="id_landlord">
-        <div class="col-4 ps-0"><label for="id_query">Описание:</label>
-
-
-
-<input type="text" name="query" class="form-control" id="id_query"></div>
-        <div class="col-2"><label for="id_min_price">Цена от:</label>
-
-
-
-<input type="number" name="min_price" class="form-control" id="id_min_price"></div>
-        <div class="col-2"><label for="id_max_price">до:</label>
-
-
-
-<input type="number" name="max_price" class="form-control" id="id_max_price"></div>
-        <div class="col-2"><label for="id_ordering">Сортировка:</label>
-
-
-
-<select name="ordering" class="form-select" id="id_ordering">
-  <option value="name">по алфавиту</option>
-
-  <option value="price">дешевые сверху</option>
-
-  <option value="-price">дорогие сверху</option>
-
-</select></div>
-
-        <div class="col-2 pe-0"><button class="btn btn-primary w-100" type="submit">Поиск</button></div>
-    </form>
-
-    <div class="d-flex flex-wrap justify-content-xl-between mb-4" id="houses-list" style="height: 430px">
+    <div class="nav-scroller py-1 mb-3 border-bottom">
+        <nav class="nav nav-underline justify-content-between">
+            <a class="nav-item nav-link link-body-emphasis active" href="http://ms.local/">Главная</a>
+            <a class="nav-item nav-link link-body-emphasis" href="http://ms.local/houses">Дома</a>
+            <a class="nav-item nav-link link-body-emphasis" href="http://ms.local/flats">Квартиры</a>
+            <a class="nav-item nav-link link-body-emphasis" href="http://ms.local/pool">С бассейном</a>
+            <a class="nav-item nav-link link-body-emphasis" href="http://ms.local/a-frames">А-фреймы</a>
+            <a class="nav-item nav-link link-body-emphasis" href="http://ms.local/cabinet/orders">Бронирования</a>
+        </nav>
     </div>
+</div>
 
-    <nav id="pagination" class="mb-3 ms-auto me-auto"></nav>
+<main>
+    <div class="container text-left py-0">
 
-    <script type="text/javascript">
-        const formatter = new Intl.NumberFormat('ru');
+        <form method="get" class="row align-items-end my-5 py-0 px-0 mx-0">
+            <input type="hidden" name="landlord" id="id_landlord">
+            <div class="col-4 ps-0"><label for="id_query">Описание:</label>
 
-        const houseTemplate = (house) =>  `
+                <input type="text" name="query" class="form-control" id="id_query"></div>
+            <div class="col-2"><label for="id_min_price">Цена от:</label>
+
+                <input type="number" name="min_price" class="form-control" id="id_min_price"></div>
+            <div class="col-2"><label for="id_max_price">до:</label>
+
+                <input type="number" name="max_price" class="form-control" id="id_max_price"></div>
+            <div class="col-2"><label for="id_ordering">Сортировка:</label>
+
+                <select name="ordering" class="form-select" id="id_ordering">
+                    <option value="name">по алфавиту</option>
+                    <option value="price">дешевые сверху</option>
+                    <option value="-price">дорогие сверху</option>
+
+                </select></div>
+
+            <div class="col-2 pe-0">
+                <button class="btn btn-primary w-100" type="submit">Поиск</button>
+            </div>
+        </form>
+
+        <div class="d-flex flex-wrap justify-content-xl-between mb-4" id="houses-list" style="height: 430px">
+        </div>
+
+        <nav id="pagination" class="mb-3 ms-auto me-auto"></nav>
+
+        <script type="text/javascript">
+            const formatter = new Intl.NumberFormat('ru');
+
+            const houseTemplate = (house) => `
             <div class="card mb-4 position-relative shadow-sm" style="width: 400px">
                 <div class="position-absolute top-0 end-0 mt-2 me-2 h4"><span class="badge bg-success">${formatter.format(house.price)}</span></div>
                 <img src="${house.preview_url}" alt="Дом ${house.name}" class="card-img-top">
@@ -126,63 +93,57 @@
                 </div>
             </div>`;
 
-        function renderHouses(houses) {
-            const housesContainer = document.getElementById("houses-list");
-            let housesHTML = "";
-            for (let i=0; i < houses.length; i++) {
-                housesHTML += houseTemplate(houses[i]);
+            function renderHouses(houses) {
+                const housesContainer = document.getElementById("houses-list");
+                let housesHTML = "";
+                for (let i = 0; i < houses.length; i++) {
+                    housesHTML += houseTemplate(houses[i]);
+                }
+
+                housesContainer.innerHTML = housesHTML;
             }
 
-            housesContainer.innerHTML = housesHTML;
-        }
-
-        $('#pagination').pagination({
-            //dataSource: 'http://127.0.0.1:8000/api/houses',
-            dataSource: 'http://ms.local/api/houses',
-            locator: 'items',
-            pageSize: 3,
-            showPrevious: true,
-            showNext: true,
-            alias: {
-                pageNumber: 'page',
-                pageSize: 'page_size'
-            },
-            callback: function(data, pagination) {
-                renderHouses(data);
-            },
-            totalNumberLocator: function(response) {
-                return response["total"];
-            }
-        });
+            $('#pagination').pagination({
+                //dataSource: 'http://127.0.0.1:8000/api/houses',
+                dataSource: 'http://ms.local/api/houses',
+                locator: 'items',
+                pageSize: 3,
+                showPrevious: true,
+                showNext: true,
+                alias: {
+                    pageNumber: 'page',
+                    pageSize: 'page_size'
+                },
+                callback: function (data, pagination) {
+                    renderHouses(data);
+                },
+                totalNumberLocator: function (response) {
+                    return response["total"];
+                }
+            });
         </script>
 
-    
 
+        <h3>Просмотренные дома</h3>
 
-<h3>Просмотренные дома</h3>
+        <div class="d-flex flex-wrap justify-content-xl-start gap-xl-4 mb-4"></div>
 
-<div class="d-flex flex-wrap justify-content-xl-start gap-xl-4 mb-4">
-    
-</div>
+    </div>
+</main>
 
-
-
-
-
-        </div>
-    </main>
-    
 <div class="container">
     <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
         <p class="col-md-4 mb-0 text-body-secondary">© 2026 ООО «Дом у моря»</p>
-        <a href="http://ms.local/" class="col-md-4 d-flex align-items-center justify-content-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none" aria-label="Bootstrap">
-        
-<svg class="bi me-2" width="40" height="32" aria-hidden="true">
-    
-    <use xlink:href="/static/frontend/icons/bootstrap-icons.svg#tree"></use>
-</svg>
+        <a href="http://ms.local/"
+           class="col-md-4 d-flex align-items-center justify-content-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none"
+           aria-label="Bootstrap">
 
-    </a>
+            <svg class="bi me-2" width="40" height="32" aria-hidden="true">
+
+                <use xlink:href="/static/frontend/icons/bootstrap-icons.svg#tree"></use>
+            </svg>
+
+        </a>
         <ul class="nav col-md-4 justify-content-end">
             <li class="nav-item"><a href="http://ms.local/" class="nav-link px-2 text-body-secondary">Главная</a></li>
             <li class="nav-item"><a href="http://ms.local/" class="nav-link px-2 text-body-secondary">Дома</a></li>
@@ -193,6 +154,5 @@
     </footer>
 </div>
 
-
-
-</body></html>
+</body>
+</html>
